@@ -2,7 +2,7 @@
 
 **A theme for [Azuriom](https://azuriom.com)** · Limeris.fr by Sliver91 · [Discord](https://discord.gg/4kV8pgC3Ck) · [limeris.fr](https://limeris.fr)
 
-> **Coming soon on the Azuriom Market.** This repository is a showcase only: it contains no code and no download. Follow the news on [Discord](https://discord.gg/4kV8pgC3Ck).
+> **[Get it on the Azuriom Market](https://market.azuriom.com/resources/286)** · €4.99. This repository is a showcase only: it contains no code and no download. Follow the news on [Discord](https://discord.gg/4kV8pgC3Ck).
 
 ![Copperworks](docs/cover.jpg)
 
@@ -63,7 +63,7 @@ Copperworks puts a working block factory on your home page, drawn live in 3D.
 
 # Français
 
-> **Prochainement sur le Market Azuriom.** Ce dépôt sert uniquement de vitrine : il ne contient ni code ni téléchargement. Suivez les nouveautés sur [Discord](https://discord.gg/4kV8pgC3Ck).
+> **[Le télécharger sur le Market Azuriom](https://market.azuriom.com/resources/286)** · 4,99 €. Ce dépôt sert uniquement de vitrine : il ne contient ni code ni téléchargement. Suivez les nouveautés sur [Discord](https://discord.gg/4kV8pgC3Ck).
 
 Copperworks installe une usine en blocs en état de marche sur votre page d'accueil, dessinée en direct en 3D.
 
