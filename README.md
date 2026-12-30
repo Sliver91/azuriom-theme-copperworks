@@ -6,6 +6,8 @@
 
 ![Copperworks](docs/cover.jpg)
 
+![Copperworks, animated preview](docs/animation.webp)
+
 [Français plus bas](#français)
 
 Copperworks puts a working block factory on your home page, drawn live in 3D.
@@ -53,6 +55,10 @@ Copperworks puts a working block factory on your home page, drawn live in 3D.
 | ![Settings with live preview](docs/settings.jpg) **Settings with live preview** | ![On phones](docs/phone.jpg) **On phones** |
 | ![Six palettes](docs/palettes.jpg) **Six palettes** |   |
 
+## Rights
+
+**Copyright © 2026 Sliver91 - Limeris. All rights reserved.** See [LICENSE](LICENSE).
+
 ---
 
 # Français
@@ -93,6 +99,10 @@ Copperworks installe une usine en blocs en état de marche sur votre page d'accu
 - Anglais et français, tout se modifie depuis l'administration, sans coder
 - Seuls l'accueil, la mise en page et les éléments sont remplacés ; toutes les autres pages sont habillées en CSS
 - Les polices, les images et les scripts sont inclus dans le thème
+
+## Droits
+
+**Copyright © 2026 Sliver91 - Limeris. Tous droits réservés.** Voir [LICENSE](LICENSE).
 
 ---
 
